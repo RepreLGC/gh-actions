@@ -7,7 +7,7 @@
 
 # GitHub Actions para LGC Stationery
 
-Este repositorio contiene flujos de trabajo de GitHub Actions específicos para automatizar diversas tareas en los proyectos de Representaciones Pedraja.
+Este repositorio contiene flujos de trabajo de GitHub Actions específicos para automatizar diversas tareas en los proyectos de LGC Stationery.
 
 ## Flujos de trabajo disponibles
 
