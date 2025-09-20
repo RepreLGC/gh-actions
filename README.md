@@ -5,7 +5,7 @@
 [![Github All Releases](https://img.shields.io/github/downloads/Representaciones-Pedraja/gh-actions/total.svg)](https://github.com/Representaciones-Pedraja/gh-actions/releases/)
 [![Github issues](https://img.shields.io/github/issue/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/issues)
 
-# GitHub Actions para Representaciones Pedraja
+# GitHub Actions para LGC Stationery
 
 Este repositorio contiene flujos de trabajo de GitHub Actions específicos para automatizar diversas tareas en los proyectos de Representaciones Pedraja.
 
