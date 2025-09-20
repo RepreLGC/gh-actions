@@ -1,8 +1,6 @@
-[![GitHub stars](https://img.shields.io/github/stars/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/stargazers)  
-[![GitHub forks](https://img.shields.io/github/forks/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/network)  
-[![GitHub release](https://img.shields.io/github/v/release/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/releases/)  
-[![Github All Releases](https://img.shields.io/github/downloads/Representaciones-Pedraja/gh-actions/total.svg)](https://github.com/Representaciones-Pedraja/gh-actions/releases/)  
-[![Github issues](https://img.shields.io/github/issues/Representaciones-Pedraja/gh-actions)](https://github.com/Representaciones-Pedraja/gh-actions/issues)  
+| Stars | Forks | Release | Downloads | Issues |
+|-------|-------|---------|-----------|--------|
+| [![GitHub stars](https://img.shields.io/github/stars/RepreLGC/gh-actions)](https://github.com/RepreLGC/gh-actions/stargazers) | [![GitHub forks](https://img.shields.io/github/forks/RepreLGC/gh-actions)](https://github.com/RepreLGC/gh-actions/network) | [![GitHub release](https://img.shields.io/github/v/release/RepreLGC/gh-actions)](https://github.com/RepreLGC/gh-actions/releases/) | [![Github All Releases](https://img.shields.io/github/downloads/RepreLGC/gh-actions/total.svg)](https://github.com/RepreLGC/gh-actions/releases/) | [![Github issues](https://img.shields.io/github/issues/RepreLGC/gh-actions)](https://github.com/RepreLGC/gh-actions/issues) |
 
 # GitHub Actions para LGC Stationery
 
