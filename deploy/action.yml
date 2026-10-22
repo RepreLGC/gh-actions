@@ -13,6 +13,10 @@ inputs:
   ssh-private-key:
     description: 'SSH private key'
     required: true
+  ghcr-token:
+    description: 'GitHub PAT with read:packages scope for GHCR login'
+    required: false
+    default: ''
 
 runs:
   using: "composite"
@@ -48,15 +52,20 @@ runs:
       - name: Run remote command via SSH
         id: ssh-command
         uses: appleboy/ssh-action@v1.2.0
+        env:
+          GHCR_TOKEN: ${{ inputs.ghcr-token }}
         with:
           host: ${{ inputs.ssh-host }}
           username: ${{ inputs.ssh-user }}
           key: ${{ inputs.ssh-private-key }}
+          envs: GHCR_TOKEN
           script: |
             echo "Move to ${{ inputs.compose-name }} directory"
             cd /var/lib/docker-deploy/${{ inputs.compose-name }}
             sudo tar -xzvf ${{ inputs.compose-name }}.tar.gz
             sudo chown -R docker-deploy:docker-deploy .
-            sudo docker logout ghcr.io 2>/dev/null || true
+            if [ -n "$GHCR_TOKEN" ]; then
+              echo "$GHCR_TOKEN" | sudo docker login ghcr.io -u github --password-stdin
+            fi
             echo "Run docker compose up"
             sudo docker compose up -d
