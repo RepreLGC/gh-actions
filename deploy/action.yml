@@ -57,5 +57,6 @@ runs:
             cd /var/lib/docker-deploy/${{ inputs.compose-name }}
             sudo tar -xzvf ${{ inputs.compose-name }}.tar.gz
             sudo chown -R docker-deploy:docker-deploy .
+            sudo docker logout ghcr.io 2>/dev/null || true
             echo "Run docker compose up"
             sudo docker compose up -d
